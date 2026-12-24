@@ -9,8 +9,7 @@ class Students(db.Model):
     gender = db.Column(db.String(10), nullable=False)
     class_name = db.Column(db.String(50), nullable=False)
 
-    def __init__(self, id, name, age, birth_date, gender, class_name):
-        self.id = id
+    def __init__(self, name, age, birth_date, gender, class_name):
         self.name = name
         self.age = age
         self.birth_date = birth_date
