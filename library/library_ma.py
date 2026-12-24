@@ -24,8 +24,8 @@ class BorrowSchema(ma.Schema):
     id = fields.Integer()
     student_id = fields.Integer()
     book_id = fields.Integer()
-    borrow_date = fields.DateTime()
-    return_date = fields.DateTime()
+    borrow_date = fields.Date()
+    return_date = fields.Date(allow_none=True)
     class Meta:
         fields = ("id", "student_id", "book_id", "borrow_date", "return_date")  
 

@@ -1,6 +1,9 @@
 from flask import Flask, app, request, Blueprint
 from .books.controller import books
 from .students.controller import students
+from .borrow.controller import borrow
+from .category_author.controller import author
+from .category_author.controller import category
 from .extension import db, ma
 from .model import Students, Books, Borrow, Category, Author
 import os
@@ -18,5 +21,8 @@ def create_app(config_file="config.py"):
     create_db(app)
     app.register_blueprint(books)
     app.register_blueprint(students)
+    app.register_blueprint(borrow)
+    app.register_blueprint(author)
+    app.register_blueprint(category)
     #print(app.config["SECRET_KEY"])
     return app 

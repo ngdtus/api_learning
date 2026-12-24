@@ -1,5 +1,6 @@
 from flask import Blueprint
-from .services import (add_student_service, delete_student_by_id_service, get_all_students_service, get_student_by_id_service, update_student_by_id_service)
+from .services import (add_student_service, delete_student_by_id_service, get_all_students_service, 
+                       get_student_by_id_service, update_student_by_id_service)
 
 students = Blueprint('students', __name__)
 
