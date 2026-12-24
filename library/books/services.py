@@ -1,10 +1,11 @@
+from marshmallow import Schema
 from library.extension import db
 from library.library_ma import BooksSchema
 from library.model import Books
-from flask import request, jsonify
+from flask import request
 import json
 
-book_schema = BooksSchema()
+book_schema = BooksSchema()     
 books_schema = BooksSchema(many=True)
 
 def add_book_service():

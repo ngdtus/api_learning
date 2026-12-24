@@ -1,6 +1,5 @@
 from flask import Blueprint
 from .services import add_book_service
-
 books = Blueprint('books', __name__)
 
 @books.route('/get-all-books')

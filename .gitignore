@@ -1,0 +1,13 @@
+# Enviroment variables
+.env
+
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+
+# Data files
+.db
+/library/library.db
